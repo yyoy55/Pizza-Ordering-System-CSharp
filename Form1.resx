@@ -1,0 +1,1188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="HeadName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="HeadName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>MV Boli, 48pt, style=Italic</value>
+  </data>
+  <data name="HeadName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>240, 78</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="HeadName.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="HeadName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1517, 189</value>
+  </data>
+  <data name="HeadName.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="HeadName.Text" xml:space="preserve">
+    <value>MAKE YOUR PIZZA</value>
+  </data>
+  <data name="&gt;&gt;HeadName.Name" xml:space="preserve">
+    <value>HeadName</value>
+  </data>
+  <data name="&gt;&gt;HeadName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;HeadName.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;HeadName.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <metadata name="gbSize.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="rblarge.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rblarge.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 223</value>
+  </data>
+  <data name="rblarge.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rblarge.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 35</value>
+  </data>
+  <data name="rblarge.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="rblarge.Text" xml:space="preserve">
+    <value>Large</value>
+  </data>
+  <data name="&gt;&gt;rblarge.Name" xml:space="preserve">
+    <value>rblarge</value>
+  </data>
+  <data name="&gt;&gt;rblarge.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rblarge.Parent" xml:space="preserve">
+    <value>gbSize</value>
+  </data>
+  <data name="&gt;&gt;rblarge.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="rbsmall.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbsmall.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 62</value>
+  </data>
+  <data name="rbsmall.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rbsmall.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 35</value>
+  </data>
+  <data name="rbsmall.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="rbsmall.Text" xml:space="preserve">
+    <value>Small</value>
+  </data>
+  <data name="&gt;&gt;rbsmall.Name" xml:space="preserve">
+    <value>rbsmall</value>
+  </data>
+  <data name="&gt;&gt;rbsmall.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rbsmall.Parent" xml:space="preserve">
+    <value>gbSize</value>
+  </data>
+  <data name="&gt;&gt;rbsmall.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="rbmeduim.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbmeduim.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 143</value>
+  </data>
+  <data name="rbmeduim.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rbmeduim.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 35</value>
+  </data>
+  <data name="rbmeduim.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="rbmeduim.Text" xml:space="preserve">
+    <value>Meduim</value>
+  </data>
+  <data name="&gt;&gt;rbmeduim.Name" xml:space="preserve">
+    <value>rbmeduim</value>
+  </data>
+  <data name="&gt;&gt;rbmeduim.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rbmeduim.Parent" xml:space="preserve">
+    <value>gbSize</value>
+  </data>
+  <data name="&gt;&gt;rbmeduim.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="gbSize.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="gbSize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>30, 274</value>
+  </data>
+  <data name="gbSize.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbSize.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbSize.Size" type="System.Drawing.Size, System.Drawing">
+    <value>375, 274</value>
+  </data>
+  <data name="gbSize.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="gbSize.Text" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="&gt;&gt;gbSize.Name" xml:space="preserve">
+    <value>gbSize</value>
+  </data>
+  <data name="&gt;&gt;gbSize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;gbSize.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;gbSize.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <metadata name="gbCrust.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="rbThin.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbThin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 62</value>
+  </data>
+  <data name="rbThin.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rbThin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>171, 35</value>
+  </data>
+  <data name="rbThin.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="rbThin.Text" xml:space="preserve">
+    <value>Thin Crust</value>
+  </data>
+  <data name="&gt;&gt;rbThin.Name" xml:space="preserve">
+    <value>rbThin</value>
+  </data>
+  <data name="&gt;&gt;rbThin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rbThin.Parent" xml:space="preserve">
+    <value>gbCrust</value>
+  </data>
+  <data name="&gt;&gt;rbThin.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="rbThick.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbThick.Location" type="System.Drawing.Point, System.Drawing">
+    <value>78, 143</value>
+  </data>
+  <data name="rbThick.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rbThick.Size" type="System.Drawing.Size, System.Drawing">
+    <value>184, 35</value>
+  </data>
+  <data name="rbThick.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="rbThick.Text" xml:space="preserve">
+    <value>Thick Crust</value>
+  </data>
+  <data name="&gt;&gt;rbThick.Name" xml:space="preserve">
+    <value>rbThick</value>
+  </data>
+  <data name="&gt;&gt;rbThick.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rbThick.Parent" xml:space="preserve">
+    <value>gbCrust</value>
+  </data>
+  <data name="&gt;&gt;rbThick.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="gbCrust.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="gbCrust.Location" type="System.Drawing.Point, System.Drawing">
+    <value>30, 627</value>
+  </data>
+  <data name="gbCrust.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbCrust.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbCrust.Size" type="System.Drawing.Size, System.Drawing">
+    <value>332, 223</value>
+  </data>
+  <data name="gbCrust.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="gbCrust.Text" xml:space="preserve">
+    <value>Crust Type</value>
+  </data>
+  <data name="&gt;&gt;gbCrust.Name" xml:space="preserve">
+    <value>gbCrust</value>
+  </data>
+  <data name="&gt;&gt;gbCrust.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;gbCrust.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;gbCrust.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <metadata name="gbTopping.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="chkGreenPeppers.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkGreenPeppers.Location" type="System.Drawing.Point, System.Drawing">
+    <value>285, 223</value>
+  </data>
+  <data name="chkGreenPeppers.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="chkGreenPeppers.Size" type="System.Drawing.Size, System.Drawing">
+    <value>229, 35</value>
+  </data>
+  <data name="chkGreenPeppers.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="chkGreenPeppers.Text" xml:space="preserve">
+    <value>Green Peppers</value>
+  </data>
+  <data name="&gt;&gt;chkGreenPeppers.Name" xml:space="preserve">
+    <value>chkGreenPeppers</value>
+  </data>
+  <data name="&gt;&gt;chkGreenPeppers.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chkGreenPeppers.Parent" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;chkGreenPeppers.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="chkExtraChees.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkExtraChees.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 62</value>
+  </data>
+  <data name="chkExtraChees.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="chkExtraChees.Size" type="System.Drawing.Size, System.Drawing">
+    <value>195, 35</value>
+  </data>
+  <data name="chkExtraChees.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="chkExtraChees.Text" xml:space="preserve">
+    <value>Extra Chees</value>
+  </data>
+  <data name="&gt;&gt;chkExtraChees.Name" xml:space="preserve">
+    <value>chkExtraChees</value>
+  </data>
+  <data name="&gt;&gt;chkExtraChees.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chkExtraChees.Parent" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;chkExtraChees.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="chkOlives.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkOlives.Location" type="System.Drawing.Point, System.Drawing">
+    <value>285, 145</value>
+  </data>
+  <data name="chkOlives.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="chkOlives.Size" type="System.Drawing.Size, System.Drawing">
+    <value>122, 35</value>
+  </data>
+  <data name="chkOlives.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="chkOlives.Text" xml:space="preserve">
+    <value>Olives</value>
+  </data>
+  <data name="&gt;&gt;chkOlives.Name" xml:space="preserve">
+    <value>chkOlives</value>
+  </data>
+  <data name="&gt;&gt;chkOlives.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chkOlives.Parent" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;chkOlives.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="chkMushrooms.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkMushrooms.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 143</value>
+  </data>
+  <data name="chkMushrooms.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="chkMushrooms.Size" type="System.Drawing.Size, System.Drawing">
+    <value>187, 35</value>
+  </data>
+  <data name="chkMushrooms.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="chkMushrooms.Text" xml:space="preserve">
+    <value>Mushrooms</value>
+  </data>
+  <data name="&gt;&gt;chkMushrooms.Name" xml:space="preserve">
+    <value>chkMushrooms</value>
+  </data>
+  <data name="&gt;&gt;chkMushrooms.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chkMushrooms.Parent" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;chkMushrooms.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="chkOnion.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkOnion.Location" type="System.Drawing.Point, System.Drawing">
+    <value>285, 62</value>
+  </data>
+  <data name="chkOnion.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="chkOnion.Size" type="System.Drawing.Size, System.Drawing">
+    <value>118, 35</value>
+  </data>
+  <data name="chkOnion.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="chkOnion.Text" xml:space="preserve">
+    <value>Onion</value>
+  </data>
+  <data name="&gt;&gt;chkOnion.Name" xml:space="preserve">
+    <value>chkOnion</value>
+  </data>
+  <data name="&gt;&gt;chkOnion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chkOnion.Parent" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;chkOnion.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="chkTomatoes.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="chkTomatoes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 223</value>
+  </data>
+  <data name="chkTomatoes.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="chkTomatoes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>167, 35</value>
+  </data>
+  <data name="chkTomatoes.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="chkTomatoes.Text" xml:space="preserve">
+    <value>Tomatoes</value>
+  </data>
+  <data name="&gt;&gt;chkTomatoes.Name" xml:space="preserve">
+    <value>chkTomatoes</value>
+  </data>
+  <data name="&gt;&gt;chkTomatoes.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;chkTomatoes.Parent" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;chkTomatoes.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="gbTopping.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="gbTopping.Location" type="System.Drawing.Point, System.Drawing">
+    <value>792, 274</value>
+  </data>
+  <data name="gbTopping.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbTopping.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbTopping.Size" type="System.Drawing.Size, System.Drawing">
+    <value>562, 274</value>
+  </data>
+  <data name="gbTopping.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="gbTopping.Text" xml:space="preserve">
+    <value>Toppings</value>
+  </data>
+  <data name="&gt;&gt;gbTopping.Name" xml:space="preserve">
+    <value>gbTopping</value>
+  </data>
+  <data name="&gt;&gt;gbTopping.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;gbTopping.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;gbTopping.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <metadata name="gbWheretoeate.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="rbTakeout.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbTakeout.Location" type="System.Drawing.Point, System.Drawing">
+    <value>288, 62</value>
+  </data>
+  <data name="rbTakeout.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rbTakeout.Size" type="System.Drawing.Size, System.Drawing">
+    <value>157, 35</value>
+  </data>
+  <data name="rbTakeout.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="rbTakeout.Text" xml:space="preserve">
+    <value>Take Out</value>
+  </data>
+  <data name="&gt;&gt;rbTakeout.Name" xml:space="preserve">
+    <value>rbTakeout</value>
+  </data>
+  <data name="&gt;&gt;rbTakeout.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rbTakeout.Parent" xml:space="preserve">
+    <value>gbWheretoeate</value>
+  </data>
+  <data name="&gt;&gt;rbTakeout.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="rbeatin.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rbeatin.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 62</value>
+  </data>
+  <data name="rbeatin.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="rbeatin.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 35</value>
+  </data>
+  <data name="rbeatin.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="rbeatin.Text" xml:space="preserve">
+    <value>Eat In</value>
+  </data>
+  <data name="&gt;&gt;rbeatin.Name" xml:space="preserve">
+    <value>rbeatin</value>
+  </data>
+  <data name="&gt;&gt;rbeatin.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rbeatin.Parent" xml:space="preserve">
+    <value>gbWheretoeate</value>
+  </data>
+  <data name="&gt;&gt;rbeatin.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="gbWheretoeate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="gbWheretoeate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>792, 627</value>
+  </data>
+  <data name="gbWheretoeate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbWheretoeate.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbWheretoeate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>562, 147</value>
+  </data>
+  <data name="gbWheretoeate.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="gbWheretoeate.Text" xml:space="preserve">
+    <value>Where To Eat</value>
+  </data>
+  <data name="&gt;&gt;gbWheretoeate.Name" xml:space="preserve">
+    <value>gbWheretoeate</value>
+  </data>
+  <data name="&gt;&gt;gbWheretoeate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;gbWheretoeate.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;gbWheretoeate.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="OStopping.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="OStopping.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="OStopping.Location" type="System.Drawing.Point, System.Drawing">
+    <value>100, 141</value>
+  </data>
+  <data name="OStopping.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="OStopping.Size" type="System.Drawing.Size, System.Drawing">
+    <value>167, 39</value>
+  </data>
+  <data name="OStopping.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="OStopping.Text" xml:space="preserve">
+    <value>Toppings:</value>
+  </data>
+  <data name="&gt;&gt;OStopping.Name" xml:space="preserve">
+    <value>OStopping</value>
+  </data>
+  <data name="&gt;&gt;OStopping.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OStopping.Parent" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;OStopping.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="LbTopping1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LbTopping1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Small, 8.25pt, style=Italic</value>
+  </data>
+  <data name="LbTopping1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1790, 468</value>
+  </data>
+  <data name="LbTopping1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="LbTopping1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 36</value>
+  </data>
+  <data name="LbTopping1.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;LbTopping1.Name" xml:space="preserve">
+    <value>LbTopping1</value>
+  </data>
+  <data name="&gt;&gt;LbTopping1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LbTopping1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;LbTopping1.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="CrustSummary.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="CrustSummary.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="CrustSummary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>110, 248</value>
+  </data>
+  <data name="CrustSummary.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="CrustSummary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>192, 39</value>
+  </data>
+  <data name="CrustSummary.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="CrustSummary.Text" xml:space="preserve">
+    <value>Curst Type:</value>
+  </data>
+  <data name="&gt;&gt;CrustSummary.Name" xml:space="preserve">
+    <value>CrustSummary</value>
+  </data>
+  <data name="&gt;&gt;CrustSummary.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CrustSummary.Parent" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;CrustSummary.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="LBcrust.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LBcrust.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.75pt</value>
+  </data>
+  <data name="LBcrust.Location" type="System.Drawing.Point, System.Drawing">
+    <value>322, 252</value>
+  </data>
+  <data name="LBcrust.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="LBcrust.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 36</value>
+  </data>
+  <data name="LBcrust.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;LBcrust.Name" xml:space="preserve">
+    <value>LBcrust</value>
+  </data>
+  <data name="&gt;&gt;LBcrust.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LBcrust.Parent" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;LBcrust.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="wheretoeatSummary.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="wheretoeatSummary.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="wheretoeatSummary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>115, 308</value>
+  </data>
+  <data name="wheretoeatSummary.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="wheretoeatSummary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>223, 39</value>
+  </data>
+  <data name="wheretoeatSummary.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="wheretoeatSummary.Text" xml:space="preserve">
+    <value>Where to Eat:</value>
+  </data>
+  <data name="&gt;&gt;wheretoeatSummary.Name" xml:space="preserve">
+    <value>wheretoeatSummary</value>
+  </data>
+  <data name="&gt;&gt;wheretoeatSummary.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;wheretoeatSummary.Parent" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;wheretoeatSummary.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="LBwheretoeat.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LBwheretoeat.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.75pt</value>
+  </data>
+  <data name="LBwheretoeat.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1928, 622</value>
+  </data>
+  <data name="LBwheretoeat.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="LBwheretoeat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 36</value>
+  </data>
+  <data name="LBwheretoeat.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;LBwheretoeat.Name" xml:space="preserve">
+    <value>LBwheretoeat</value>
+  </data>
+  <data name="&gt;&gt;LBwheretoeat.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LBwheretoeat.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;LBwheretoeat.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="TotalPricesumry.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TotalPricesumry.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
+  <data name="TotalPricesumry.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1622, 729</value>
+  </data>
+  <data name="TotalPricesumry.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="TotalPricesumry.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 40</value>
+  </data>
+  <data name="TotalPricesumry.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="TotalPricesumry.Text" xml:space="preserve">
+    <value>Total Price:</value>
+  </data>
+  <data name="&gt;&gt;TotalPricesumry.Name" xml:space="preserve">
+    <value>TotalPricesumry</value>
+  </data>
+  <data name="&gt;&gt;TotalPricesumry.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TotalPricesumry.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;TotalPricesumry.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="LbTotalPrice.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LbTotalPrice.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Tahoma, 26.25pt, style=Italic</value>
+  </data>
+  <data name="LbTotalPrice.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1855, 770</value>
+  </data>
+  <data name="LbTotalPrice.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="LbTotalPrice.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 95</value>
+  </data>
+  <data name="LbTotalPrice.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="LbTotalPrice.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;LbTotalPrice.Name" xml:space="preserve">
+    <value>LbTotalPrice</value>
+  </data>
+  <data name="&gt;&gt;LbTotalPrice.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LbTotalPrice.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;LbTotalPrice.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btnOrderPizza.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="btnOrderPizza.Location" type="System.Drawing.Point, System.Drawing">
+    <value>720, 830</value>
+  </data>
+  <data name="btnOrderPizza.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="btnOrderPizza.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 78</value>
+  </data>
+  <data name="btnOrderPizza.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="btnOrderPizza.Text" xml:space="preserve">
+    <value>Order Pizza</value>
+  </data>
+  <data name="&gt;&gt;btnOrderPizza.Name" xml:space="preserve">
+    <value>btnOrderPizza</value>
+  </data>
+  <data name="&gt;&gt;btnOrderPizza.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnOrderPizza.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnOrderPizza.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="btnResetForm.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="btnResetForm.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1240, 830</value>
+  </data>
+  <data name="btnResetForm.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="btnResetForm.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 78</value>
+  </data>
+  <data name="btnResetForm.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="btnResetForm.Text" xml:space="preserve">
+    <value>Reset Form</value>
+  </data>
+  <data name="&gt;&gt;btnResetForm.Name" xml:space="preserve">
+    <value>btnResetForm</value>
+  </data>
+  <data name="&gt;&gt;btnResetForm.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnResetForm.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnResetForm.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="LbSize.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="LbSize.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="LbSize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>100, 71</value>
+  </data>
+  <data name="LbSize.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="LbSize.Size" type="System.Drawing.Size, System.Drawing">
+    <value>93, 39</value>
+  </data>
+  <data name="LbSize.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="LbSize.Text" xml:space="preserve">
+    <value>Size:</value>
+  </data>
+  <data name="&gt;&gt;LbSize.Name" xml:space="preserve">
+    <value>LbSize</value>
+  </data>
+  <data name="&gt;&gt;LbSize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;LbSize.Parent" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;LbSize.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Lbsizechoice.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="Lbsizechoice.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="Lbsizechoice.Location" type="System.Drawing.Point, System.Drawing">
+    <value>202, 71</value>
+  </data>
+  <data name="Lbsizechoice.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="Lbsizechoice.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 31</value>
+  </data>
+  <data name="Lbsizechoice.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;Lbsizechoice.Name" xml:space="preserve">
+    <value>Lbsizechoice</value>
+  </data>
+  <data name="&gt;&gt;Lbsizechoice.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Lbsizechoice.Parent" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;Lbsizechoice.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="gbOrderSummary.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="gbOrderSummary.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="gbOrderSummary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1568, 274</value>
+  </data>
+  <data name="gbOrderSummary.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbOrderSummary.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="gbOrderSummary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>548, 393</value>
+  </data>
+  <data name="gbOrderSummary.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="gbOrderSummary.Text" xml:space="preserve">
+    <value>Order Summary</value>
+  </data>
+  <data name="&gt;&gt;gbOrderSummary.Name" xml:space="preserve">
+    <value>gbOrderSummary</value>
+  </data>
+  <data name="&gt;&gt;gbOrderSummary.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;gbOrderSummary.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;gbOrderSummary.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="numericUpDown1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1902, 674</value>
+  </data>
+  <data name="numericUpDown1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="numericUpDown1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>300, 36</value>
+  </data>
+  <data name="numericUpDown1.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;numericUpDown1.Name" xml:space="preserve">
+    <value>numericUpDown1</value>
+  </data>
+  <data name="&gt;&gt;numericUpDown1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;numericUpDown1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;numericUpDown1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Historic, 9.75pt, style=Bold, Italic</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1560, 674</value>
+  </data>
+  <data name="label1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 0, 8, 0</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>274, 41</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Number Of Pizza :</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>15, 29</value>
+  </data>
+  <data name="$this.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>2260, 990</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.25pt, style=Italic</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 7, 8, 7</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Pizza Order</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>PizzaPorject</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
